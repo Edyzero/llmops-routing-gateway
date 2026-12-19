@@ -22,6 +22,7 @@ jobs:
           python scripts/train_router.py
           python scripts/run_benchmark.py
           python scripts/eval_gate.py
+          python research/replication/audit.py
           python research/replication/compare.py
   console:
     runs-on: ubuntu-latest

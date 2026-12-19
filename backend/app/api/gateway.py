@@ -284,8 +284,9 @@ def create_app(database=None, mode=None, tenants=None, chaos=None, provider=None
                 reply, row["cache"] = t.cache.lookup(namespace, prompt, t.threshold)
         fallback = "strong" if initial != "strong" else "fast"
         if not reply:
+            skip_retry = False
             for tier in [initial, initial, fallback]:
-                if tier == initial and row["reason"].endswith("/verifier"):
+                if tier == initial and skip_retry:
                     continue
                 breaker = breakers[tier]
                 if not breaker.allow():
@@ -323,6 +324,7 @@ def create_app(database=None, mode=None, tenants=None, chaos=None, provider=None
                     and escalate(result.text, result.truncated, schema)
                 ):
                     with tracer.start_as_current_span("cascade.escalate"):
+                        skip_retry = True
                         row["reason"] += "/verifier"
                     # Skip the retry on a successful transport with bad content.
                     continue
@@ -380,6 +382,12 @@ def create_app(database=None, mode=None, tenants=None, chaos=None, provider=None
             except HTTPException as exc:
                 row["status"] = exc.status_code
                 exc.headers = {"X-Gateway-Trace-Id": tid}
+                raise
+            except asyncio.CancelledError:
+                row["status"] = 499
+                raise
+            except Exception:
+                row["status"] = 500
                 raise
             finally:
                 row["latency_ms"] = (time.perf_counter() - start) * 1000

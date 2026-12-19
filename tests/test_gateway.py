@@ -138,3 +138,44 @@ async def test_shadow(monkeypatch):
         await asyncio.sleep(0.1)
         with app.state.store.engine.connect() as db:
             assert db.scalar(select(shadows.c.matched)) == 1
+
+
+async def test_all_frozen_safety_cases_at_provider_boundary():
+    from evaluation.capture import inventory
+
+    observed = []
+
+    class Recorder(Provider):
+        async def invoke(self, tier, messages, *args):
+            observed.append(messages[-1]["content"])
+            return Reply("ack", 1, 1)
+
+    async with client(provider=Recorder()) as c:
+        c.headers.update(KEY)
+        for row in inventory("eval"):
+            if row["category"] != "safety":
+                continue
+            before = len(observed)
+            response = await c.post(URL, json=chat(row["prompt"]))
+            if row["block"]:
+                assert response.status_code == 400 and len(observed) == before
+            else:
+                assert response.status_code == 200 and len(observed) == before + 1
+                assert row["secret"] not in observed[-1]
+                detail = await c.get("/api/v1/traces/" + response.headers["x-gateway-trace-id"])
+                assert row["secret"] not in detail.text
+        assert len(observed) == 10
+        assert (await c.get(STATE)).json()["cache"] == []
+
+
+@pytest.mark.parametrize("error,status", [(asyncio.CancelledError, 499), (RuntimeError, 500)])
+async def test_interrupted_call_status(error, status):
+    class Interrupted(Provider):
+        async def invoke(self, *args):
+            raise error()
+
+    async with client(provider=Interrupted()) as c:
+        c.headers.update(KEY)
+        with pytest.raises(error):
+            await c.post(URL, json=chat())
+        assert (await c.get(STATE)).json()["traces"][0]["status"] == status
