@@ -12,11 +12,22 @@ services:
       OTLP_ENDPOINT: ${OTLP_ENDPOINT:-}
       TENANTS:
     extra_hosts: ["host.docker.internal:host-gateway"]
+    healthcheck:
+      test: ["CMD", ".venv/bin/python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"]
+      interval: 3s
+      timeout: 5s
+      retries: 20
   console:
     build:
       context: .
       dockerfile: frontend/Dockerfile
-    depends_on: [gateway]
+    depends_on:
+      gateway:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/"]
+      interval: 3s
+      retries: 10
     ports: ["127.0.0.1:5173:80"]
   jaeger:
     image: jaegertracing/all-in-one:1.62.0
