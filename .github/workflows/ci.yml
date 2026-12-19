@@ -3,6 +3,16 @@ on: [push, pull_request]
 permissions:
   contents: read
 jobs:
+  staging:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Check private ECS service and rollback configuration
+        run: uvx --from cfn-lint cfn-lint deploy/aws.yml
+      - name: Deploy two API processes and test shared limits, failure and recovery
+        run: bash deploy/drill.sh
   gateway:
     runs-on: ubuntu-latest
     env:

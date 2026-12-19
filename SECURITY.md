@@ -1,5 +1,7 @@
 # Operating boundaries
 
+For multi-process staging, see the [deployment controls and remaining gaps](docs/deployment.md).
+
 Use synthetic prompts on loopback. Before granting access, replace the public demo key via TENANTS and restrict the listener. The demo admin can change tenant policy and, if enabled, inject faults into shared upstreams. Do not publish the Vite server. Provide TLS, request-size limits and authentication at a trusted edge. Keep the model server private.
 
 ```json

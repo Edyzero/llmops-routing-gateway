@@ -12,4 +12,4 @@
 | Tied span timestamps | Clock granularity could place a child first. Order ties by parent presence. | Tiny durations are noisy. |
 | First Compose CI probe reset | A published port existed before the API was ready. Added health checks and a proxied chat assertion. | A local Docker daemon was unavailable. |
 
-See [review notes](research/replication/README.md) and the [case-level ledger](reports/failure_analysis.md).
+See [review notes](../../research/replication/README.md) and the [case-level ledger](../../reports/failure_analysis.md).

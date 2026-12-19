@@ -21,13 +21,13 @@ def inventory(split):
     return [json.loads(line) for line in raw.splitlines()]
 
 
-def measure(tier, row):
+def measure(tier, row, limit=256):
     payload = {
         "model": MODELS[tier],
         "messages": [{"role": "user", "content": row["prompt"]}],
         "stream": False,
         "think": False,
-        "options": {"seed": 42, "temperature": 0, "num_predict": 256},
+        "options": {"seed": 42, "temperature": 0, "num_predict": limit},
     }
     if "schema" in row:
         payload["format"] = row["schema"]

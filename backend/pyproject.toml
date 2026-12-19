@@ -3,7 +3,17 @@ name = "strata-gateway"
 version = "0.1.0"
 requires-python = ">=3.12,<3.13"
 dependencies = [
- "fastapi", "uvicorn", "sqlalchemy>=2,<3", "alembic", "opentelemetry-sdk", "httpx", "numpy", "scikit-learn", "jsonschema", "pydantic>=2"
+ "fastapi",
+ "uvicorn",
+ "sqlalchemy>=2,<3",
+ "alembic",
+ "opentelemetry-sdk",
+ "httpx",
+ "numpy",
+ "scikit-learn",
+ "jsonschema",
+ "pydantic>=2",
+ "redis>=5,<8",
 ]
 [project.optional-dependencies]
 semantic = ["sentence-transformers"]

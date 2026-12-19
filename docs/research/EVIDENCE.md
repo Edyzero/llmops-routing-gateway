@@ -9,7 +9,7 @@
 
 ## Local observations
 
-* [Inputs](data/manifests/sha256.json), [hardware](reports/hardware.json), [fast training measurements](reports/fast_dev.jsonl) and [labels](reports/dev_labels.json).
-* Matched observations for [fast](reports/fast_eval.jsonl), [code](reports/code_eval.jsonl) and [strong](reports/strong_eval.jsonl). Each includes measured elapsed time, counts, completion text after tagged reasoning removal and a truncation flag.
-* [Policy decisions](reports/decisions.jsonl), [controls](reports/controls.json), [MiniLM observations](reports/minilm.json), [contract probe](reports/contract_probe.json) and [load results](reports/load_and_chaos_report.md).
-* [Independent aggregation](research/replication/comparison.json) and [browser evidence](docs/screenshots).
+* [Inputs](../../data/manifests/sha256.json), [hardware](../../reports/hardware.json), [fast training measurements](../../reports/fast_dev.jsonl) and [labels](../../reports/dev_labels.json).
+* Matched observations for [fast](../../reports/fast_eval.jsonl), [code](../../reports/code_eval.jsonl) and [strong](../../reports/strong_eval.jsonl). Each includes measured elapsed time, counts, completion text after tagged reasoning removal and a truncation flag.
+* [Policy decisions](../../reports/decisions.jsonl), [controls](../../reports/controls.json), [MiniLM observations](../../reports/minilm.json), [contract probe](../../reports/contract_probe.json) and [load results](../../reports/load_and_chaos_report.md).
+* [Independent aggregation](../../research/replication/comparison.json) and [browser evidence](../../docs/screenshots).

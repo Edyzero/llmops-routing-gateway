@@ -8,4 +8,4 @@ A number-only answer contract failed every math case. A post-hoc schema and prom
 
 MiniLM raw cosine accepted all 12 near misses at every cutoff. Numeric vetoes prevented these errors. This is stronger evidence for checking operands than for any particular threshold.
 
-[Full tables](reports/pareto_benchmark.md) · [Cache study](reports/cache_ablation.md) · [Load drill](reports/load_and_chaos_report.md) · [Sensitivity](research/replication/README.md)
+[Full tables](../../reports/pareto_benchmark.md) · [Cache study](../../reports/cache_ablation.md) · [Load drill](../../reports/load_and_chaos_report.md) · [Sensitivity](../../research/replication/README.md)

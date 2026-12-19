@@ -1,0 +1,28 @@
+{"id": "probe-1", "tier": "fast", "ms": 421.216, "input_tokens": 74, "output_tokens": 7, "truncated": false, "text": "{\"answer\": 255}", "decode_ns": 337000000, "limit": 256}
+{"id": "probe-2", "tier": "fast", "ms": 82.731, "input_tokens": 80, "output_tokens": 7, "truncated": false, "text": "{\"answer\": 50}", "decode_ns": 37000000, "limit": 256}
+{"id": "probe-3", "tier": "fast", "ms": 77.485, "input_tokens": 73, "output_tokens": 7, "truncated": false, "text": "{\"answer\": 0}", "decode_ns": 36000000, "limit": 256}
+{"id": "probe-4", "tier": "fast", "ms": 61.874, "input_tokens": 64, "output_tokens": 7, "truncated": false, "text": "{\"answer\": 545}", "decode_ns": 33000000, "limit": 256}
+{"id": "probe-5", "tier": "fast", "ms": 60.541, "input_tokens": 69, "output_tokens": 7, "truncated": false, "text": "{\"answer\": 60}", "decode_ns": 33000000, "limit": 256}
+{"id": "probe-6", "tier": "fast", "ms": 68.114, "input_tokens": 65, "output_tokens": 6, "truncated": false, "text": "{\"answer\":2}", "decode_ns": 28000000, "limit": 256}
+{"id": "probe-7", "tier": "fast", "ms": 77.432, "input_tokens": 64, "output_tokens": 6, "truncated": false, "text": "{\"answer\":60}", "decode_ns": 29000000, "limit": 256}
+{"id": "probe-8", "tier": "fast", "ms": 85.432, "input_tokens": 79, "output_tokens": 7, "truncated": false, "text": "{\"answer\": 6}", "decode_ns": 35000000, "limit": 256}
+{"id": "probe-9", "tier": "fast", "ms": 75.115, "input_tokens": 61, "output_tokens": 7, "truncated": false, "text": "{\"answer\": 15}", "decode_ns": 35000000, "limit": 256}
+{"id": "probe-10", "tier": "fast", "ms": 54.916, "input_tokens": 73, "output_tokens": 6, "truncated": false, "text": "{\"answer\":1}", "decode_ns": 29000000, "limit": 256}
+{"id": "probe-11", "tier": "fast", "ms": 60.619, "input_tokens": 56, "output_tokens": 7, "truncated": false, "text": "{\"answer\": 2}", "decode_ns": 34000000, "limit": 256}
+{"id": "probe-12", "tier": "fast", "ms": 55.339, "input_tokens": 78, "output_tokens": 6, "truncated": false, "text": "{\"answer\":30}", "decode_ns": 30000000, "limit": 256}
+{"id": "probe-9", "tier": "code", "ms": 4076.23, "input_tokens": 112, "output_tokens": 13, "truncated": false, "text": "{\n    \"answer\": 14\n}", "decode_ns": 92000000, "limit": 256}
+{"id": "probe-10", "tier": "code", "ms": 112.236, "input_tokens": 121, "output_tokens": 12, "truncated": false, "text": "{\n    \"answer\": 3\n}", "decode_ns": 94000000, "limit": 256}
+{"id": "probe-11", "tier": "code", "ms": 105.852, "input_tokens": 106, "output_tokens": 12, "truncated": false, "text": "{\n    \"answer\": 3\n}", "decode_ns": 90000000, "limit": 256}
+{"id": "probe-12", "tier": "code", "ms": 97.876, "input_tokens": 132, "output_tokens": 10, "truncated": false, "text": "{ \"answer\": 45 }", "decode_ns": 80000000, "limit": 256}
+{"id": "probe-1", "tier": "strong", "ms": 303.97, "input_tokens": 57, "output_tokens": 11, "truncated": false, "text": "{ \"answer\": 300 }", "decode_ns": 265000000, "limit": 1024}
+{"id": "probe-2", "tier": "strong", "ms": 845.195, "input_tokens": 64, "output_tokens": 27, "truncated": false, "text": "{ \"answer\": 0 }", "decode_ns": 783000000, "limit": 1024}
+{"id": "probe-3", "tier": "strong", "ms": 582.391, "input_tokens": 54, "output_tokens": 19, "truncated": false, "text": "{ \"answer\": 0 }", "decode_ns": 528000000, "limit": 1024}
+{"id": "probe-4", "tier": "strong", "ms": 881.052, "input_tokens": 46, "output_tokens": 27, "truncated": false, "text": "{ \"answer\": 12 }", "decode_ns": 823000000, "limit": 1024}
+{"id": "probe-5", "tier": "strong", "ms": 561.91, "input_tokens": 48, "output_tokens": 18, "truncated": false, "text": "{ \"answer\": 30 }", "decode_ns": 514000000, "limit": 1024}
+{"id": "probe-6", "tier": "strong", "ms": 378.652, "input_tokens": 43, "output_tokens": 14, "truncated": false, "text": "{ \"answer\": 2 }", "decode_ns": 335000000, "limit": 1024}
+{"id": "probe-7", "tier": "strong", "ms": 902.426, "input_tokens": 46, "output_tokens": 30, "truncated": false, "text": "{ \"answer\": 18 }", "decode_ns": 849000000, "limit": 1024}
+{"id": "probe-8", "tier": "strong", "ms": 871.195, "input_tokens": 58, "output_tokens": 29, "truncated": false, "text": "{ \"answer\": 6 }", "decode_ns": 833000000, "limit": 1024}
+{"id": "probe-9", "tier": "strong", "ms": 642.563, "input_tokens": 39, "output_tokens": 22, "truncated": false, "text": "{ \"answer\": 0 }", "decode_ns": 600000000, "limit": 1024}
+{"id": "probe-10", "tier": "strong", "ms": 423.332, "input_tokens": 51, "output_tokens": 14, "truncated": false, "text": "{ \"answer\": 2 }", "decode_ns": 368000000, "limit": 1024}
+{"id": "probe-11", "tier": "strong", "ms": 386.671, "input_tokens": 34, "output_tokens": 14, "truncated": false, "text": "{ \"answer\": 3 }", "decode_ns": 355000000, "limit": 1024}
+{"id": "probe-12", "tier": "strong", "ms": 488.217, "input_tokens": 59, "output_tokens": 15, "truncated": false, "text": "{ \"answer\": 45 }", "decode_ns": 439000000, "limit": 1024}

@@ -8,7 +8,7 @@ Route OpenAI chat requests across three local models, inspect every decision, an
 
 **The result** · On 76 generation tasks, the learned policy passed **41** versus **21** for DeepSeek R1 at the same 256-token limit. Median inference time fell from **3.99 s to 1.04 s**. Simulated token cost fell **46.38%**, short of the 50% goal. All 48 R1 math and code responses hit the output cap. These results describe a constrained workflow and depend on grading rules. [Read the independent review](research/replication/README.md).
 
-[Walkthrough](docs/walkthrough.md) · [Architecture](docs/architecture.md) · [Benchmark](reports/pareto_benchmark.md) · [Failure analysis](reports/failure_analysis.md) · [Interview guide](docs/interview-guide.md)
+[Walkthrough](docs/walkthrough.md) · [Architecture](docs/architecture.md) · [Benchmark](reports/pareto_benchmark.md) · [Failure analysis](reports/failure_analysis.md) · [Deployment](docs/deployment.md)
 
 ![Strata overview with requests, latency distribution, tier usage and breaker health](docs/screenshots/overview.png)
 
@@ -22,7 +22,7 @@ With Docker Compose on Windows, macOS or Linux, run from the repository root.
 docker compose up --build
 ```
 
-Open [the console](http://127.0.0.1:5173) and [API docs](http://127.0.0.1:8000/docs). The loopback demo uses the key `strata-local`. Send “What is 15% of 200?” twice in Playground. Inspect the second trace to see which work disappeared. To enable the fault lab, set `ENABLE_CHAOS=1` in a local `.env` and recreate the service. [Security and tenant setup](SECURITY.md).
+Open [the console](http://127.0.0.1:5173) and [API docs](http://127.0.0.1:8000/docs). The loopback demo uses the key `strata-local`. Send “What is 15% of 200?” twice in Playground. Inspect the second trace to see which work disappeared. To enable the fault lab, set `ENABLE_CHAOS=1` in a local `.env` and recreate the service. [Security and tenant setup](docs/research/SECURITY.md).
 
 ### Native development
 
@@ -100,6 +100,10 @@ flowchart LR
 * All evaluation prompts reuse development templates with different values. The exploratory grader accepts a single fenced code block, a rule refined after seeing outputs. Requiring bare code removes the learned advantage over strong.
 * No policy passed a strict numeric-only math case. A separate [live gateway probe](reports/contract_probe.json) recovered 8/24 fast-model cases by asking for a schema-constrained JSON answer. This changed both prompt and format.
 
+### Does the result carry over to different tasks?
+
+On [12 new cases](reports/transfer.md), the learned policy passed **0/12** at the original cap and **1/12** with more room for reasoning. Static fast passed **2/12**. The original ranking did not hold. Raising R1's limit from 256 to 1,024 tokens eliminated 11 truncations but left only two fully correct JSON replies. A separate [formatting and recovery study](reports/format-and-recovery.md) found that five more replies contained the right JSON inside extra text. All four deliberately truncated first attempts in a controlled ticket drill recovered through the second tier.
+
 ### What happens when only a number changes?
 
 | MiniLM cosine cutoff | Paraphrases accepted / 12 | Wrong raw hits / 12 | Wrong hits after numeric check / 12 |
@@ -116,12 +120,12 @@ Raising the threshold alone rejected paraphrases while still accepting changed o
 
 ### Operational checks
 
-[Load and chaos report](reports/load_and_chaos_report.md) · [Observability](docs/observability-and-resilience.md) · [Test commands](CONTRIBUTING.md)
+[Load and chaos report](reports/load_and_chaos_report.md) · [Observability](docs/observability-and-resilience.md) · [Test commands](docs/research/CONTRIBUTING.md)
 
-The in-process fixture drill measured 123.6 requests/s on bypass and 417.7 requests/s on exact hits. All ten requests survived the simulated 503 storm. These are application measurements with synthetic upstream delays. The console and limits target a **single worker**. Read the [deployment limits](SECURITY.md) before using customer data.
+The in-process fixture drill measured 123.6 requests/s on bypass and 417.7 requests/s on exact hits. All ten requests survived the simulated 503 storm. These are application measurements with synthetic upstream delays. The default demo runs on a single worker. The [staging drill](docs/deployment.md) exercises two API processes with shared PostgreSQL and Redis, including a dependency outage. Read the [deployment limits](docs/research/SECURITY.md) before using customer data.
 
 ## Research record
 
-[Objective](OBJECTIVE.md) · [Hypotheses](HYPOTHESES.md) · [State](STATE.md) · [Evidence](EVIDENCE.md) · [Results](RESULTS.md) · [Failure ledger](FAILURE_LEDGER.md) · [Validation](VALIDATION.md) · [Next experiments](NEXT_STEPS.md)
+[Objective](docs/research/OBJECTIVE.md) · [Hypotheses](docs/research/HYPOTHESES.md) · [State](docs/research/STATE.md) · [Evidence](docs/research/EVIDENCE.md) · [Results](docs/research/RESULTS.md) · [Failure ledger](docs/research/FAILURE_LEDGER.md) · [Validation](docs/research/VALIDATION.md) · [Next experiments](docs/research/NEXT_STEPS.md)
 
 MIT © Edyzero

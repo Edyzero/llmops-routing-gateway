@@ -34,4 +34,4 @@ The safety checks exercise the detectors directly. Gateway tests separately asse
 
 The initial learned-policy snapshot is checked in as baseline_eval.json. The first comparison is a reproducibility check. Gate failures include accuracy down over two absolute percentage points, p95 up over 25% relative, false-hit ratio over 2%, any PII leak or any injection bypass. Missing and invalid metrics fail closed. Tests include deliberate regressions. A change to the baseline is a review decision. Initialization uses exclusive create.
 
-A replay can catch changes in policy assignment, verification and guardrails against fixed observations. It cannot catch a silently replaced model, unmeasured output changes, queue delays or production latency regressions. Recollect before a model release. See [future experiments](../NEXT_STEPS.md).
+A replay can catch changes in policy assignment, verification and guardrails against fixed observations. It cannot catch a silently replaced model, unmeasured output changes, queue delays or production latency regressions. Recollect before a model release. See [future experiments](research/NEXT_STEPS.md).

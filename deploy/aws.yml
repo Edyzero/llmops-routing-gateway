@@ -1,0 +1,116 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Strata API service for a private ECS environment with external PostgreSQL, Redis and Ollama
+Parameters:
+  Cluster:
+    Type: String
+  Image:
+    Type: String
+    AllowedPattern: '.+@sha256:[a-f0-9]{64}'
+  ExecutionRole:
+    Type: String
+    Description: Execution role with permission to pull images, send logs and read the three secrets
+  PrivateSubnets:
+    Type: List<AWS::EC2::Subnet::Id>
+  ServiceSecurityGroup:
+    Type: AWS::EC2::SecurityGroup::Id
+    Description: Inbound TCP 8000 only from the internal load balancer
+  TargetGroupArn:
+    Type: String
+    Description: Existing internal ALB IP target group with health check path /ready
+  PostgresUrlSecret:
+    Type: String
+    Description: Secret ARN for the full postgresql+psycopg connection URL
+  RedisUrlSecret:
+    Type: String
+    Description: Secret ARN for the full rediss connection URL
+  TenantsSecret:
+    Type: String
+    Description: Secret ARN for the JSON map of virtual keys
+  OllamaUrl:
+    Type: String
+    AllowedPattern: 'https://.+'
+  AlarmTopic:
+    Type: String
+    Description: Existing SNS topic ARN
+Resources:
+  Logs:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      RetentionInDays: 14
+  Task:
+    Type: AWS::ECS::TaskDefinition
+    Properties:
+      Cpu: '1024'
+      Memory: '2048'
+      NetworkMode: awsvpc
+      RequiresCompatibilities: [FARGATE]
+      ExecutionRoleArn: !Ref ExecutionRole
+      ContainerDefinitions:
+        - Name: gateway
+          Image: !Ref Image
+          Essential: true
+          PortMappings:
+            - ContainerPort: 8000
+          Environment:
+            - {Name: STRATA_STAGE, Value: staging}
+            - {Name: PROVIDER, Value: ollama}
+            - {Name: OLLAMA_URL, Value: !Ref OllamaUrl}
+          Secrets:
+            - {Name: TENANTS, ValueFrom: !Ref TenantsSecret}
+            - {Name: DATABASE_URL, ValueFrom: !Ref PostgresUrlSecret}
+            - {Name: REDIS_URL, ValueFrom: !Ref RedisUrlSecret}
+          LogConfiguration:
+            LogDriver: awslogs
+            Options:
+              awslogs-group: !Ref Logs
+              awslogs-region: !Ref AWS::Region
+              awslogs-stream-prefix: strata
+  Api:
+    Type: AWS::ECS::Service
+    Properties:
+      Cluster: !Ref Cluster
+      DesiredCount: 2
+      LaunchType: FARGATE
+      TaskDefinition: !Ref Task
+      HealthCheckGracePeriodSeconds: 60
+      DeploymentConfiguration:
+        DeploymentCircuitBreaker: {Enable: true, Rollback: true}
+        MinimumHealthyPercent: 100
+        MaximumPercent: 200
+      NetworkConfiguration:
+        AwsvpcConfiguration:
+          AssignPublicIp: DISABLED
+          SecurityGroups: [!Ref ServiceSecurityGroup]
+          Subnets: !Ref PrivateSubnets
+      LoadBalancers:
+        - ContainerName: gateway
+          ContainerPort: 8000
+          TargetGroupArn: !Ref TargetGroupArn
+  FailureCount:
+    Type: AWS::Logs::MetricFilter
+    Properties:
+      LogGroupName: !Ref Logs
+      FilterPattern: '{ $.status >= 500 }'
+      MetricTransformations:
+        - MetricNamespace: !Sub 'Strata/${AWS::StackName}'
+          MetricName: ChatFailures
+          MetricValue: '1'
+  ChatAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmDescription: Five server errors in five minutes. Check quota service, SQL and upstream health.
+      AlarmActions: [!Ref AlarmTopic]
+      Namespace: !Sub 'Strata/${AWS::StackName}'
+      MetricName: ChatFailures
+      Statistic: Sum
+      Period: 300
+      Threshold: 5
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+      EvaluationPeriods: 1
+      TreatMissingData: notBreaching
+Outputs:
+  Service:
+    Value: !GetAtt Api.Name
+  Logs:
+    Value: !Ref Logs
+

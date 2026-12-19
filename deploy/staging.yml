@@ -1,0 +1,51 @@
+# Disposable, isolated two-worker deployment. Supply ephemeral credentials.
+name: strata-staging
+x-api: &api
+  image: strata-gateway:${STRATA_TAG:-candidate}
+  networks: [default, ingress]
+  environment:
+    STRATA_STAGE: staging
+    TENANTS: ${TENANTS:?set TENANTS}
+    PROVIDER: fixture
+    REDIS_URL: redis://redis:6379/0
+    DATABASE_URL: postgresql+psycopg://strata:${PG_PASSWORD:?set PG_PASSWORD}@postgres/strata
+  healthcheck:
+    test: ["CMD", ".venv/bin/python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready',timeout=3)"]
+    interval: 2s
+    timeout: 5s
+    retries: 30
+  depends_on:
+    postgres:
+      condition: service_healthy
+    redis:
+      condition: service_healthy
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: strata
+      POSTGRES_PASSWORD: ${PG_PASSWORD:?set PG_PASSWORD}
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "strata"]
+      interval: 2s
+      retries: 20
+  redis:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 2s
+      retries: 20
+  primary:
+    <<: *api
+    ports: ["127.0.0.1:18001:8000"]
+  secondary:
+    <<: *api
+    ports: ["127.0.0.1:18002:8000"]
+    depends_on:
+      primary:
+        condition: service_healthy
+networks:
+  ingress: {}
+  default:
+    internal: true
+

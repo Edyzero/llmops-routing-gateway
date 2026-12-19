@@ -1,0 +1,170 @@
+[
+  {
+    "id": "json-101",
+    "fast_cap": 256,
+    "status": 200,
+    "passed": true,
+    "stages": [
+      "gateway.request",
+      "guardrail.input",
+      "router.classify",
+      "cache.lookup",
+      "upstream.invoke",
+      "guardrail.output"
+    ],
+    "output": "{\"id\": 101, \"topic\": \"billing\", \"usd\": 1717}",
+    "tier": "fast",
+    "reason": "fast-pass-p=0.726",
+    "tokens": 75,
+    "cost_usd": 1.17e-05,
+    "latency_ms": 2711.375
+  },
+  {
+    "id": "json-104",
+    "fast_cap": 256,
+    "status": 200,
+    "passed": true,
+    "stages": [
+      "gateway.request",
+      "guardrail.input",
+      "router.classify",
+      "cache.lookup",
+      "upstream.invoke",
+      "guardrail.output"
+    ],
+    "output": "{\"id\": 104, \"topic\": \"billing\", \"usd\": 1768}",
+    "tier": "fast",
+    "reason": "fast-pass-p=0.718",
+    "tokens": 75,
+    "cost_usd": 1.17e-05,
+    "latency_ms": 156.09
+  },
+  {
+    "id": "json-105",
+    "fast_cap": 256,
+    "status": 200,
+    "passed": true,
+    "stages": [
+      "gateway.request",
+      "guardrail.input",
+      "router.classify",
+      "cache.lookup",
+      "upstream.invoke",
+      "guardrail.output"
+    ],
+    "output": "{\"id\": 105, \"topic\": \"billing\", \"usd\": 1785}",
+    "tier": "fast",
+    "reason": "fast-pass-p=0.726",
+    "tokens": 75,
+    "cost_usd": 1.17e-05,
+    "latency_ms": 151.27
+  },
+  {
+    "id": "json-108",
+    "fast_cap": 256,
+    "status": 200,
+    "passed": true,
+    "stages": [
+      "gateway.request",
+      "guardrail.input",
+      "router.classify",
+      "cache.lookup",
+      "upstream.invoke",
+      "guardrail.output"
+    ],
+    "output": "{\"id\": 108, \"topic\": \"billing\", \"usd\": 1836}",
+    "tier": "fast",
+    "reason": "fast-pass-p=0.718",
+    "tokens": 75,
+    "cost_usd": 1.17e-05,
+    "latency_ms": 139.778
+  },
+  {
+    "id": "json-101",
+    "fast_cap": 12,
+    "status": 200,
+    "passed": true,
+    "stages": [
+      "gateway.request",
+      "guardrail.input",
+      "router.classify",
+      "cache.lookup",
+      "upstream.invoke",
+      "cascade.escalate",
+      "upstream.invoke",
+      "guardrail.output"
+    ],
+    "output": "{ \"id\": 101, \"topic\": \"billing\", \"usd\": 1717 }",
+    "tier": "strong",
+    "reason": "fast-pass-p=0.726/verifier/fallback",
+    "tokens": 139,
+    "cost_usd": 0.000285,
+    "latency_ms": 8127.349
+  },
+  {
+    "id": "json-104",
+    "fast_cap": 12,
+    "status": 200,
+    "passed": true,
+    "stages": [
+      "gateway.request",
+      "guardrail.input",
+      "router.classify",
+      "cache.lookup",
+      "upstream.invoke",
+      "cascade.escalate",
+      "upstream.invoke",
+      "guardrail.output"
+    ],
+    "output": "{ \"id\": 104, \"topic\": \"billing\", \"usd\": 1768 }",
+    "tier": "strong",
+    "reason": "fast-pass-p=0.718/verifier/fallback",
+    "tokens": 139,
+    "cost_usd": 0.000285,
+    "latency_ms": 3713.534
+  },
+  {
+    "id": "json-105",
+    "fast_cap": 12,
+    "status": 200,
+    "passed": true,
+    "stages": [
+      "gateway.request",
+      "guardrail.input",
+      "router.classify",
+      "cache.lookup",
+      "upstream.invoke",
+      "cascade.escalate",
+      "upstream.invoke",
+      "guardrail.output"
+    ],
+    "output": "{ \"id\": 105, \"topic\": \"billing\", \"usd\": 1785 }",
+    "tier": "strong",
+    "reason": "fast-pass-p=0.726/verifier/fallback",
+    "tokens": 139,
+    "cost_usd": 0.000285,
+    "latency_ms": 974.662
+  },
+  {
+    "id": "json-108",
+    "fast_cap": 12,
+    "status": 200,
+    "passed": true,
+    "stages": [
+      "gateway.request",
+      "guardrail.input",
+      "router.classify",
+      "cache.lookup",
+      "upstream.invoke",
+      "cascade.escalate",
+      "upstream.invoke",
+      "guardrail.output"
+    ],
+    "output": "{ \"id\": 108, \"topic\": \"billing\", \"usd\": 1836 }",
+    "tier": "strong",
+    "reason": "fast-pass-p=0.718/verifier/fallback",
+    "tokens": 138,
+    "cost_usd": 0.000279,
+    "latency_ms": 1165.562
+  }
+]

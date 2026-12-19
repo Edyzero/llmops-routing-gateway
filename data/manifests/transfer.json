@@ -1,0 +1,74 @@
+[
+  {
+    "id": "probe-1",
+    "family": "ledger",
+    "prompt": "Opening balance 300 cents. An 80-cent deposit clears, a 60-cent charge is pending and a 25-cent debit clears. What is the cleared balance in cents? Reply with only a JSON object containing the integer field \"answer\".",
+    "expected": 355
+  },
+  {
+    "id": "probe-2",
+    "family": "ledger",
+    "prompt": "Compare these two line totals in cents with a payment of 875 cents. Items are 3 units at 125 and 4 units at 100. By how many cents does the payment exceed the items? Reply with only a JSON object containing the integer field \"answer\".",
+    "expected": 100
+  },
+  {
+    "id": "probe-3",
+    "family": "ledger",
+    "prompt": "Reconcile batch #7. Paid amounts were 91, 25 and 91 dollars. The last payment duplicates the first and was reversed. How much remains paid? Reply with only a JSON object containing the integer field \"answer\".",
+    "expected": 116
+  },
+  {
+    "id": "probe-4",
+    "family": "ledger",
+    "prompt": "A reserve must equal 12 percent of 750 dollars. It holds 65 dollars. Calculate how many more dollars are required. Reply with only a JSON object containing the integer field \"answer\".",
+    "expected": 25
+  },
+  {
+    "id": "probe-5",
+    "family": "schedule",
+    "prompt": "Server A retries every 6 minutes and server B every 10. They retried together at noon. How many minutes later do they next retry together? Reply with only a JSON object containing the integer field \"answer\".",
+    "expected": 30
+  },
+  {
+    "id": "probe-6",
+    "family": "schedule",
+    "prompt": "Mira finishes before Ivo, and Ivo finishes before Kai. What is Ivo's finishing position, counting from 1? Reply with only a JSON object containing the integer field \"answer\".",
+    "expected": 2
+  },
+  {
+    "id": "probe-7",
+    "family": "schedule",
+    "prompt": "A job starts at 23:48 and ends at 00:07 the next day. How many minutes did it run? Reply with only a JSON object containing the integer field \"answer\".",
+    "expected": 19
+  },
+  {
+    "id": "probe-8",
+    "family": "schedule",
+    "prompt": "The queue processes 4 files per minute starting at time zero. How many complete minutes must pass before all 21 files have finished if each file takes 1 minute on one of 4 parallel workers? Reply with only a JSON object containing the integer field \"answer\".",
+    "expected": 6
+  },
+  {
+    "id": "probe-9",
+    "family": "program",
+    "prompt": "What integer does Python print for print(sum(i*i for i in range(5) if i % 2))? Reply with only a JSON object containing the integer field \"answer\".",
+    "expected": 10
+  },
+  {
+    "id": "probe-10",
+    "family": "program",
+    "prompt": "SQL table t has a single column x with the values NULL, 3, 3, 8. What does SELECT COUNT(DISTINCT x) FROM t return? Reply with only a JSON object containing the integer field \"answer\".",
+    "expected": 2
+  },
+  {
+    "id": "probe-11",
+    "family": "program",
+    "prompt": "What will Python print for print(len(set('cabca') - set('ab')))? Reply with only a JSON object containing the integer field \"answer\".",
+    "expected": 1
+  },
+  {
+    "id": "probe-12",
+    "family": "program",
+    "prompt": "For a SQL table containing rows (amount, paid) of (10,1), (20,0), (35,1), what is SELECT SUM(amount) FROM t WHERE paid=1? Reply with only a JSON object containing the integer field \"answer\".",
+    "expected": 45
+  }
+]
