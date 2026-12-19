@@ -1,0 +1,29 @@
+services:
+  gateway:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["state:/state"]
+    environment:
+      PROVIDER: ${PROVIDER:-fixture}
+      OLLAMA_URL: http://host.docker.internal:11434
+      ENABLE_CHAOS: ${ENABLE_CHAOS:-0}
+      OTLP_ENDPOINT: ${OTLP_ENDPOINT:-}
+      TENANTS:
+    extra_hosts: ["host.docker.internal:host-gateway"]
+  console:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    depends_on: [gateway]
+    ports: ["127.0.0.1:5173:80"]
+  jaeger:
+    image: jaegertracing/all-in-one:1.62.0
+    profiles: [tracing]
+    environment:
+      COLLECTOR_OTLP_ENABLED: "true"
+    ports: ["127.0.0.1:16686:16686"]
+volumes:
+  state:
+

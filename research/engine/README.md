@@ -1,0 +1,7 @@
+# Engine evidence and prior art
+
+[FrugalGPT](https://arxiv.org/abs/2305.05176) investigates learned cascades. [RouteLLM](https://arxiv.org/abs/2406.18665) learns routing from preference data. [GPTCache](https://github.com/zilliztech/GPTCache) implements semantic caching. The contribution here is a reproducible local integration. No algorithmic novelty or transfer of published savings is claimed.
+
+The learned policy estimates fast-model pass probability from measured dev labels using TF-IDF 1–2 grams and five structural features. A fixed 0.65 cutoff trades away cheap coverage to avoid difficult questions. It is a design choice without independent calibration. Code always takes the specialist. A syntactically valid incorrect answer may still pass the escalation checks.
+
+An initial lexical experiment gave cosine 1.0 for “Flights from Paris to Berlin” and its reversed itinerary, yielding a wrong hit. The fallback now requires identical ordered tokens after stopword removal. Both modes additionally compare ordered numbers, arithmetic signs, negations and capitalized entities. These conservative vetoes can miss true paraphrases. The neural path can still confuse lowercase entities. Bypass caching for sensitive or order-dependent workloads. Reproduce counterexamples with tests/test_engine.py. TTL and LRU are bounded per process. A matching template suite cannot establish open-world safety.

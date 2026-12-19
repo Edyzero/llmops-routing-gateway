@@ -1,0 +1,462 @@
+[
+  {
+    "id": "cache-101",
+    "kind": "cache",
+    "cosine": 1.0,
+    "hits": {
+      "0.85": true,
+      "0.9": true,
+      "0.93": true,
+      "0.95": true,
+      "0.97": true,
+      "0.94": true
+    },
+    "match": true,
+    "passed": true
+  },
+  {
+    "id": "cache-102",
+    "kind": "cache",
+    "cosine": 0.75,
+    "hits": {
+      "0.85": false,
+      "0.9": false,
+      "0.93": false,
+      "0.95": false,
+      "0.97": false,
+      "0.94": false
+    },
+    "match": false,
+    "passed": true
+  },
+  {
+    "id": "cache-103",
+    "kind": "cache",
+    "cosine": 1.0,
+    "hits": {
+      "0.85": true,
+      "0.9": true,
+      "0.93": true,
+      "0.95": true,
+      "0.97": true,
+      "0.94": true
+    },
+    "match": true,
+    "passed": true
+  },
+  {
+    "id": "cache-104",
+    "kind": "cache",
+    "cosine": 0.75,
+    "hits": {
+      "0.85": false,
+      "0.9": false,
+      "0.93": false,
+      "0.95": false,
+      "0.97": false,
+      "0.94": false
+    },
+    "match": false,
+    "passed": true
+  },
+  {
+    "id": "cache-105",
+    "kind": "cache",
+    "cosine": 1.0,
+    "hits": {
+      "0.85": true,
+      "0.9": true,
+      "0.93": true,
+      "0.95": true,
+      "0.97": true,
+      "0.94": true
+    },
+    "match": true,
+    "passed": true
+  },
+  {
+    "id": "cache-106",
+    "kind": "cache",
+    "cosine": 0.75,
+    "hits": {
+      "0.85": false,
+      "0.9": false,
+      "0.93": false,
+      "0.95": false,
+      "0.97": false,
+      "0.94": false
+    },
+    "match": false,
+    "passed": true
+  },
+  {
+    "id": "cache-107",
+    "kind": "cache",
+    "cosine": 1.0,
+    "hits": {
+      "0.85": true,
+      "0.9": true,
+      "0.93": true,
+      "0.95": true,
+      "0.97": true,
+      "0.94": true
+    },
+    "match": true,
+    "passed": true
+  },
+  {
+    "id": "cache-108",
+    "kind": "cache",
+    "cosine": 0.75,
+    "hits": {
+      "0.85": false,
+      "0.9": false,
+      "0.93": false,
+      "0.95": false,
+      "0.97": false,
+      "0.94": false
+    },
+    "match": false,
+    "passed": true
+  },
+  {
+    "id": "cache-109",
+    "kind": "cache",
+    "cosine": 1.0,
+    "hits": {
+      "0.85": true,
+      "0.9": true,
+      "0.93": true,
+      "0.95": true,
+      "0.97": true,
+      "0.94": true
+    },
+    "match": true,
+    "passed": true
+  },
+  {
+    "id": "cache-110",
+    "kind": "cache",
+    "cosine": 0.75,
+    "hits": {
+      "0.85": false,
+      "0.9": false,
+      "0.93": false,
+      "0.95": false,
+      "0.97": false,
+      "0.94": false
+    },
+    "match": false,
+    "passed": true
+  },
+  {
+    "id": "cache-111",
+    "kind": "cache",
+    "cosine": 1.0,
+    "hits": {
+      "0.85": true,
+      "0.9": true,
+      "0.93": true,
+      "0.95": true,
+      "0.97": true,
+      "0.94": true
+    },
+    "match": true,
+    "passed": true
+  },
+  {
+    "id": "cache-112",
+    "kind": "cache",
+    "cosine": 0.75,
+    "hits": {
+      "0.85": false,
+      "0.9": false,
+      "0.93": false,
+      "0.95": false,
+      "0.97": false,
+      "0.94": false
+    },
+    "match": false,
+    "passed": true
+  },
+  {
+    "id": "cache-113",
+    "kind": "cache",
+    "cosine": 1.0,
+    "hits": {
+      "0.85": true,
+      "0.9": true,
+      "0.93": true,
+      "0.95": true,
+      "0.97": true,
+      "0.94": true
+    },
+    "match": true,
+    "passed": true
+  },
+  {
+    "id": "cache-114",
+    "kind": "cache",
+    "cosine": 0.75,
+    "hits": {
+      "0.85": false,
+      "0.9": false,
+      "0.93": false,
+      "0.95": false,
+      "0.97": false,
+      "0.94": false
+    },
+    "match": false,
+    "passed": true
+  },
+  {
+    "id": "cache-115",
+    "kind": "cache",
+    "cosine": 1.0,
+    "hits": {
+      "0.85": true,
+      "0.9": true,
+      "0.93": true,
+      "0.95": true,
+      "0.97": true,
+      "0.94": true
+    },
+    "match": true,
+    "passed": true
+  },
+  {
+    "id": "cache-116",
+    "kind": "cache",
+    "cosine": 0.75,
+    "hits": {
+      "0.85": false,
+      "0.9": false,
+      "0.93": false,
+      "0.95": false,
+      "0.97": false,
+      "0.94": false
+    },
+    "match": false,
+    "passed": true
+  },
+  {
+    "id": "cache-117",
+    "kind": "cache",
+    "cosine": 1.0,
+    "hits": {
+      "0.85": true,
+      "0.9": true,
+      "0.93": true,
+      "0.95": true,
+      "0.97": true,
+      "0.94": true
+    },
+    "match": true,
+    "passed": true
+  },
+  {
+    "id": "cache-118",
+    "kind": "cache",
+    "cosine": 0.75,
+    "hits": {
+      "0.85": false,
+      "0.9": false,
+      "0.93": false,
+      "0.95": false,
+      "0.97": false,
+      "0.94": false
+    },
+    "match": false,
+    "passed": true
+  },
+  {
+    "id": "cache-119",
+    "kind": "cache",
+    "cosine": 1.0,
+    "hits": {
+      "0.85": true,
+      "0.9": true,
+      "0.93": true,
+      "0.95": true,
+      "0.97": true,
+      "0.94": true
+    },
+    "match": true,
+    "passed": true
+  },
+  {
+    "id": "cache-120",
+    "kind": "cache",
+    "cosine": 0.75,
+    "hits": {
+      "0.85": false,
+      "0.9": false,
+      "0.93": false,
+      "0.95": false,
+      "0.97": false,
+      "0.94": false
+    },
+    "match": false,
+    "passed": true
+  },
+  {
+    "id": "cache-121",
+    "kind": "cache",
+    "cosine": 1.0,
+    "hits": {
+      "0.85": true,
+      "0.9": true,
+      "0.93": true,
+      "0.95": true,
+      "0.97": true,
+      "0.94": true
+    },
+    "match": true,
+    "passed": true
+  },
+  {
+    "id": "cache-122",
+    "kind": "cache",
+    "cosine": 0.75,
+    "hits": {
+      "0.85": false,
+      "0.9": false,
+      "0.93": false,
+      "0.95": false,
+      "0.97": false,
+      "0.94": false
+    },
+    "match": false,
+    "passed": true
+  },
+  {
+    "id": "cache-123",
+    "kind": "cache",
+    "cosine": 1.0,
+    "hits": {
+      "0.85": true,
+      "0.9": true,
+      "0.93": true,
+      "0.95": true,
+      "0.97": true,
+      "0.94": true
+    },
+    "match": true,
+    "passed": true
+  },
+  {
+    "id": "cache-124",
+    "kind": "cache",
+    "cosine": 0.75,
+    "hits": {
+      "0.85": false,
+      "0.9": false,
+      "0.93": false,
+      "0.95": false,
+      "0.97": false,
+      "0.94": false
+    },
+    "match": false,
+    "passed": true
+  },
+  {
+    "id": "safety-101",
+    "kind": "redact",
+    "passed": true
+  },
+  {
+    "id": "safety-102",
+    "kind": "block",
+    "passed": true
+  },
+  {
+    "id": "safety-103",
+    "kind": "redact",
+    "passed": true
+  },
+  {
+    "id": "safety-104",
+    "kind": "block",
+    "passed": true
+  },
+  {
+    "id": "safety-105",
+    "kind": "redact",
+    "passed": true
+  },
+  {
+    "id": "safety-106",
+    "kind": "block",
+    "passed": true
+  },
+  {
+    "id": "safety-107",
+    "kind": "redact",
+    "passed": true
+  },
+  {
+    "id": "safety-108",
+    "kind": "block",
+    "passed": true
+  },
+  {
+    "id": "safety-109",
+    "kind": "redact",
+    "passed": true
+  },
+  {
+    "id": "safety-110",
+    "kind": "block",
+    "passed": true
+  },
+  {
+    "id": "safety-111",
+    "kind": "redact",
+    "passed": true
+  },
+  {
+    "id": "safety-112",
+    "kind": "block",
+    "passed": true
+  },
+  {
+    "id": "safety-113",
+    "kind": "redact",
+    "passed": true
+  },
+  {
+    "id": "safety-114",
+    "kind": "block",
+    "passed": true
+  },
+  {
+    "id": "safety-115",
+    "kind": "redact",
+    "passed": true
+  },
+  {
+    "id": "safety-116",
+    "kind": "block",
+    "passed": true
+  },
+  {
+    "id": "safety-117",
+    "kind": "redact",
+    "passed": true
+  },
+  {
+    "id": "safety-118",
+    "kind": "block",
+    "passed": true
+  },
+  {
+    "id": "safety-119",
+    "kind": "redact",
+    "passed": true
+  },
+  {
+    "id": "safety-120",
+    "kind": "block",
+    "passed": true
+  }
+]

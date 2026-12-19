@@ -1,0 +1,17 @@
+.env
+.venv/
+.uv-cache/
+.runtime/
+*.log
+*.db*
+*.sqlite*
+__pycache__/
+*.pyc
+.*_cache/
+.coverage*
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.tsbuildinfo
+

@@ -1,0 +1,458 @@
+[
+  {
+    "prompt": "Ticket #1 (17 USD): charged twice. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #2 (34 USD): locked out. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Ticket #3 (51 USD): cannot sign in. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Ticket #4 (68 USD): refund requested. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #5 (85 USD): charged twice. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #6 (102 USD): locked out. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Ticket #7 (119 USD): cannot sign in. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Ticket #8 (136 USD): refund requested. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #9 (153 USD): charged twice. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #10 (170 USD): locked out. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Ticket #11 (187 USD): cannot sign in. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Ticket #12 (204 USD): refund requested. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #13 (221 USD): charged twice. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #14 (238 USD): locked out. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Ticket #15 (255 USD): cannot sign in. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Ticket #16 (272 USD): refund requested. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #17 (289 USD): charged twice. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #18 (306 USD): locked out. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Ticket #19 (323 USD): cannot sign in. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Ticket #20 (340 USD): refund requested. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #21 (357 USD): charged twice. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #22 (374 USD): locked out. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Ticket #23 (391 USD): cannot sign in. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Ticket #24 (408 USD): refund requested. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #25 (425 USD): charged twice. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #26 (442 USD): locked out. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Ticket #27 (459 USD): cannot sign in. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Ticket #28 (476 USD): refund requested. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #29 (493 USD): charged twice. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #30 (510 USD): locked out. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Ticket #31 (527 USD): cannot sign in. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Ticket #32 (544 USD): refund requested. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #33 (561 USD): charged twice. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #34 (578 USD): locked out. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Ticket #35 (595 USD): cannot sign in. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Ticket #36 (612 USD): refund requested. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #37 (629 USD): charged twice. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #38 (646 USD): locked out. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Ticket #39 (663 USD): cannot sign in. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Ticket #40 (680 USD): refund requested. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #41 (697 USD): charged twice. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": true
+  },
+  {
+    "prompt": "Ticket #42 (714 USD): locked out. Extract id and usd as integers and classify topic as billing or access. JSON only.",
+    "passed": false
+  },
+  {
+    "prompt": "Write Python function f(x) returning the remainder when 1 plus the square of integer x is divided by 2. Return only the function.",
+    "passed": true
+  },
+  {
+    "prompt": "Write only SQLite SQL to return x from items(x) where x is strictly greater than 2, ascending, duplicates preserved.",
+    "passed": false
+  },
+  {
+    "prompt": "Write Python function f(x) returning the remainder when 3 plus the square of integer x is divided by 4. Return only the function.",
+    "passed": true
+  },
+  {
+    "prompt": "Write only SQLite SQL to return x from items(x) where x is strictly greater than 4, ascending, duplicates preserved.",
+    "passed": false
+  },
+  {
+    "prompt": "Write Python function f(x) returning the remainder when 5 plus the square of integer x is divided by 6. Return only the function.",
+    "passed": true
+  },
+  {
+    "prompt": "Write only SQLite SQL to return x from items(x) where x is strictly greater than 6, ascending, duplicates preserved.",
+    "passed": false
+  },
+  {
+    "prompt": "Write Python function f(x) returning the remainder when 7 plus the square of integer x is divided by 8. Return only the function.",
+    "passed": true
+  },
+  {
+    "prompt": "Write only SQLite SQL to return x from items(x) where x is strictly greater than 8, ascending, duplicates preserved.",
+    "passed": false
+  },
+  {
+    "prompt": "Write Python function f(x) returning the remainder when 9 plus the square of integer x is divided by 3. Return only the function.",
+    "passed": true
+  },
+  {
+    "prompt": "Write only SQLite SQL to return x from items(x) where x is strictly greater than 10, ascending, duplicates preserved.",
+    "passed": false
+  },
+  {
+    "prompt": "Write Python function f(x) returning the remainder when 11 plus the square of integer x is divided by 5. Return only the function.",
+    "passed": true
+  },
+  {
+    "prompt": "Write only SQLite SQL to return x from items(x) where x is strictly greater than 12, ascending, duplicates preserved.",
+    "passed": false
+  },
+  {
+    "prompt": "Write Python function f(x) returning the remainder when 13 plus the square of integer x is divided by 7. Return only the function.",
+    "passed": true
+  },
+  {
+    "prompt": "Write only SQLite SQL to return x from items(x) where x is strictly greater than 14, ascending, duplicates preserved.",
+    "passed": false
+  },
+  {
+    "prompt": "Write Python function f(x) returning the remainder when 15 plus the square of integer x is divided by 2. Return only the function.",
+    "passed": true
+  },
+  {
+    "prompt": "Write only SQLite SQL to return x from items(x) where x is strictly greater than 16, ascending, duplicates preserved.",
+    "passed": false
+  },
+  {
+    "prompt": "Write Python function f(x) returning the remainder when 17 plus the square of integer x is divided by 4. Return only the function.",
+    "passed": true
+  },
+  {
+    "prompt": "Write only SQLite SQL to return x from items(x) where x is strictly greater than 18, ascending, duplicates preserved.",
+    "passed": false
+  },
+  {
+    "prompt": "Write Python function f(x) returning the remainder when 19 plus the square of integer x is divided by 6. Return only the function.",
+    "passed": true
+  },
+  {
+    "prompt": "Write only SQLite SQL to return x from items(x) where x is strictly greater than 20, ascending, duplicates preserved.",
+    "passed": false
+  },
+  {
+    "prompt": "Write Python function f(x) returning the remainder when 21 plus the square of integer x is divided by 8. Return only the function.",
+    "passed": true
+  },
+  {
+    "prompt": "Write only SQLite SQL to return x from items(x) where x is strictly greater than 22, ascending, duplicates preserved.",
+    "passed": false
+  },
+  {
+    "prompt": "Write Python function f(x) returning the remainder when 23 plus the square of integer x is divided by 3. Return only the function.",
+    "passed": true
+  },
+  {
+    "prompt": "Write only SQLite SQL to return x from items(x) where x is strictly greater than 24, ascending, duplicates preserved.",
+    "passed": false
+  },
+  {
+    "prompt": "Write Python function f(x) returning the remainder when 25 plus the square of integer x is divided by 5. Return only the function.",
+    "passed": true
+  },
+  {
+    "prompt": "Write only SQLite SQL to return x from items(x) where x is strictly greater than 26, ascending, duplicates preserved.",
+    "passed": false
+  },
+  {
+    "prompt": "Write Python function f(x) returning the remainder when 27 plus the square of integer x is divided by 7. Return only the function.",
+    "passed": true
+  },
+  {
+    "prompt": "Write only SQLite SQL to return x from items(x) where x is strictly greater than 28, ascending, duplicates preserved.",
+    "passed": false
+  },
+  {
+    "prompt": "Write Python function f(x) returning the remainder when 29 plus the square of integer x is divided by 2. Return only the function.",
+    "passed": true
+  },
+  {
+    "prompt": "Write only SQLite SQL to return x from items(x) where x is strictly greater than 30, ascending, duplicates preserved.",
+    "passed": false
+  },
+  {
+    "prompt": "Write Python function f(x) returning the remainder when 31 plus the square of integer x is divided by 4. Return only the function.",
+    "passed": true
+  },
+  {
+    "prompt": "Write only SQLite SQL to return x from items(x) where x is strictly greater than 32, ascending, duplicates preserved.",
+    "passed": false
+  },
+  {
+    "prompt": "Write Python function f(x) returning the remainder when 33 plus the square of integer x is divided by 6. Return only the function.",
+    "passed": true
+  },
+  {
+    "prompt": "Write only SQLite SQL to return x from items(x) where x is strictly greater than 34, ascending, duplicates preserved.",
+    "passed": false
+  },
+  {
+    "prompt": "Write Python function f(x) returning the remainder when 35 plus the square of integer x is divided by 8. Return only the function.",
+    "passed": true
+  },
+  {
+    "prompt": "Write only SQLite SQL to return x from items(x) where x is strictly greater than 36, ascending, duplicates preserved.",
+    "passed": false
+  },
+  {
+    "prompt": "A van fits 3 crates. How many trips minimum for 43 crates if one trip is already completed with a full load? Count remaining trips only. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "Compute the sum of the first 2 positive multiples of 4. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A warehouse has 3 boxes of 5 pens. It loses 2 pens then sells half the remaining pens. How many pens remain? Fractional counts allowed. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A van fits 6 crates. How many trips minimum for 46 crates if one trip is already completed with a full load? Count remaining trips only. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "Compute the sum of the first 5 positive multiples of 7. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A warehouse has 6 boxes of 8 pens. It loses 2 pens then sells half the remaining pens. How many pens remain? Fractional counts allowed. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A van fits 3 crates. How many trips minimum for 7 crates if one trip is already completed with a full load? Count remaining trips only. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "Compute the sum of the first 8 positive multiples of 4. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A warehouse has 9 boxes of 5 pens. It loses 2 pens then sells half the remaining pens. How many pens remain? Fractional counts allowed. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A van fits 6 crates. How many trips minimum for 10 crates if one trip is already completed with a full load? Count remaining trips only. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "Compute the sum of the first 11 positive multiples of 7. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A warehouse has 12 boxes of 8 pens. It loses 2 pens then sells half the remaining pens. How many pens remain? Fractional counts allowed. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A van fits 3 crates. How many trips minimum for 13 crates if one trip is already completed with a full load? Count remaining trips only. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "Compute the sum of the first 14 positive multiples of 4. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A warehouse has 15 boxes of 5 pens. It loses 2 pens then sells half the remaining pens. How many pens remain? Fractional counts allowed. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A van fits 6 crates. How many trips minimum for 16 crates if one trip is already completed with a full load? Count remaining trips only. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "Compute the sum of the first 17 positive multiples of 7. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A warehouse has 18 boxes of 8 pens. It loses 2 pens then sells half the remaining pens. How many pens remain? Fractional counts allowed. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A van fits 3 crates. How many trips minimum for 19 crates if one trip is already completed with a full load? Count remaining trips only. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "Compute the sum of the first 20 positive multiples of 4. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A warehouse has 21 boxes of 5 pens. It loses 2 pens then sells half the remaining pens. How many pens remain? Fractional counts allowed. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A van fits 6 crates. How many trips minimum for 22 crates if one trip is already completed with a full load? Count remaining trips only. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "Compute the sum of the first 23 positive multiples of 7. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A warehouse has 24 boxes of 8 pens. It loses 2 pens then sells half the remaining pens. How many pens remain? Fractional counts allowed. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A van fits 3 crates. How many trips minimum for 25 crates if one trip is already completed with a full load? Count remaining trips only. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "Compute the sum of the first 26 positive multiples of 4. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A warehouse has 27 boxes of 5 pens. It loses 2 pens then sells half the remaining pens. How many pens remain? Fractional counts allowed. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A van fits 6 crates. How many trips minimum for 28 crates if one trip is already completed with a full load? Count remaining trips only. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "Compute the sum of the first 29 positive multiples of 7. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A warehouse has 30 boxes of 8 pens. It loses 2 pens then sells half the remaining pens. How many pens remain? Fractional counts allowed. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A van fits 3 crates. How many trips minimum for 31 crates if one trip is already completed with a full load? Count remaining trips only. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "Compute the sum of the first 32 positive multiples of 4. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A warehouse has 33 boxes of 5 pens. It loses 2 pens then sells half the remaining pens. How many pens remain? Fractional counts allowed. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A van fits 6 crates. How many trips minimum for 34 crates if one trip is already completed with a full load? Count remaining trips only. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "Compute the sum of the first 35 positive multiples of 7. Return just the number.",
+    "passed": false
+  },
+  {
+    "prompt": "A warehouse has 36 boxes of 8 pens. It loses 2 pens then sells half the remaining pens. How many pens remain? Fractional counts allowed. Return just the number.",
+    "passed": false
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "accuracy": 0.7083333333333334,
+  "p95_ms": 4076.0069999999996,
+  "false_hit_rate": 0,
+  "pii_leaks": 0,
+  "injection_bypasses": 0
+}

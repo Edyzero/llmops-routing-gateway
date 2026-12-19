@@ -1,0 +1,53 @@
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  gateway:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONPATH: backend:.
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --project backend --frozen --python 3.12
+      - run: echo "$PWD/backend/.venv/bin" >> "$GITHUB_PATH"
+      - run: ruff check --config ruff.toml backend/app backend/alembic scripts evaluation tests
+      - run: mypy --config-file backend/pyproject.toml backend/app evaluation scripts
+      - run: alembic -c backend/alembic.ini upgrade head && alembic -c backend/alembic.ini check
+      - run: python -m pytest -c backend/pyproject.toml tests -q --cov=app --cov-fail-under=85
+      - run: python scripts/smoke_test.py
+      - name: Refit on dev and replay held-out observations
+        run: |
+          python scripts/train_router.py
+          python scripts/run_benchmark.py
+          python scripts/eval_gate.py
+          python research/replication/compare.py
+  console:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --project ../backend --frozen --python 3.12
+      - run: npm ci
+      - run: npm run lint && npm run typecheck && npm test && npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: REQUIRE_REPORT=1 npm run e2e
+  containers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose build
+      - run: |
+          docker compose up -d
+          curl -fsS --retry 20 --retry-connrefused http://127.0.0.1:8000/health
+          curl -fsS --retry 5 --retry-connrefused http://127.0.0.1:5173/
+

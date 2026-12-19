@@ -1,0 +1,403 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "observations": [
+    {
+      "id": "cache-101",
+      "kind": "cache",
+      "cosine": 0.9027011394500732,
+      "hits": {
+        "0.85": true,
+        "0.9": true,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": true,
+      "passed": false
+    },
+    {
+      "id": "cache-102",
+      "kind": "cache",
+      "cosine": 0.9896151423454285,
+      "hits": {
+        "0.85": false,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": false,
+      "passed": true
+    },
+    {
+      "id": "cache-103",
+      "kind": "cache",
+      "cosine": 0.8916186094284058,
+      "hits": {
+        "0.85": true,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": true,
+      "passed": false
+    },
+    {
+      "id": "cache-104",
+      "kind": "cache",
+      "cosine": 0.9831864833831787,
+      "hits": {
+        "0.85": false,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": false,
+      "passed": true
+    },
+    {
+      "id": "cache-105",
+      "kind": "cache",
+      "cosine": 0.894627571105957,
+      "hits": {
+        "0.85": true,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": true,
+      "passed": false
+    },
+    {
+      "id": "cache-106",
+      "kind": "cache",
+      "cosine": 0.9804885387420654,
+      "hits": {
+        "0.85": false,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": false,
+      "passed": true
+    },
+    {
+      "id": "cache-107",
+      "kind": "cache",
+      "cosine": 0.8776047229766846,
+      "hits": {
+        "0.85": true,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": true,
+      "passed": false
+    },
+    {
+      "id": "cache-108",
+      "kind": "cache",
+      "cosine": 0.9899179935455322,
+      "hits": {
+        "0.85": false,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": false,
+      "passed": true
+    },
+    {
+      "id": "cache-109",
+      "kind": "cache",
+      "cosine": 0.883642315864563,
+      "hits": {
+        "0.85": true,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": true,
+      "passed": false
+    },
+    {
+      "id": "cache-110",
+      "kind": "cache",
+      "cosine": 0.9875228404998779,
+      "hits": {
+        "0.85": false,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": false,
+      "passed": true
+    },
+    {
+      "id": "cache-111",
+      "kind": "cache",
+      "cosine": 0.8878165483474731,
+      "hits": {
+        "0.85": true,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": true,
+      "passed": false
+    },
+    {
+      "id": "cache-112",
+      "kind": "cache",
+      "cosine": 0.9871627688407898,
+      "hits": {
+        "0.85": false,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": false,
+      "passed": true
+    },
+    {
+      "id": "cache-113",
+      "kind": "cache",
+      "cosine": 0.8929800987243652,
+      "hits": {
+        "0.85": true,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": true,
+      "passed": false
+    },
+    {
+      "id": "cache-114",
+      "kind": "cache",
+      "cosine": 0.988133430480957,
+      "hits": {
+        "0.85": false,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": false,
+      "passed": true
+    },
+    {
+      "id": "cache-115",
+      "kind": "cache",
+      "cosine": 0.8977367877960205,
+      "hits": {
+        "0.85": true,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": true,
+      "passed": false
+    },
+    {
+      "id": "cache-116",
+      "kind": "cache",
+      "cosine": 0.9892725944519043,
+      "hits": {
+        "0.85": false,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": false,
+      "passed": true
+    },
+    {
+      "id": "cache-117",
+      "kind": "cache",
+      "cosine": 0.8882837295532227,
+      "hits": {
+        "0.85": true,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": true,
+      "passed": false
+    },
+    {
+      "id": "cache-118",
+      "kind": "cache",
+      "cosine": 0.9922190308570862,
+      "hits": {
+        "0.85": false,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": false,
+      "passed": true
+    },
+    {
+      "id": "cache-119",
+      "kind": "cache",
+      "cosine": 0.9030484557151794,
+      "hits": {
+        "0.85": true,
+        "0.9": true,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": true,
+      "passed": false
+    },
+    {
+      "id": "cache-120",
+      "kind": "cache",
+      "cosine": 0.9856709837913513,
+      "hits": {
+        "0.85": false,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": false,
+      "passed": true
+    },
+    {
+      "id": "cache-121",
+      "kind": "cache",
+      "cosine": 0.8787018060684204,
+      "hits": {
+        "0.85": true,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": true,
+      "passed": false
+    },
+    {
+      "id": "cache-122",
+      "kind": "cache",
+      "cosine": 0.9884673357009888,
+      "hits": {
+        "0.85": false,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": false,
+      "passed": true
+    },
+    {
+      "id": "cache-123",
+      "kind": "cache",
+      "cosine": 0.8876003623008728,
+      "hits": {
+        "0.85": true,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": true,
+      "passed": false
+    },
+    {
+      "id": "cache-124",
+      "kind": "cache",
+      "cosine": 0.9877629280090332,
+      "hits": {
+        "0.85": false,
+        "0.9": false,
+        "0.93": false,
+        "0.95": false,
+        "0.97": false,
+        "0.94": false
+      },
+      "match": false,
+      "passed": true
+    }
+  ],
+  "ablation": [
+    {
+      "threshold": 0.85,
+      "hit_rate": 1,
+      "false_hit_rate": 0,
+      "raw_false_hit_rate": 1
+    },
+    {
+      "threshold": 0.9,
+      "hit_rate": 0.16666666666666666,
+      "false_hit_rate": 0,
+      "raw_false_hit_rate": 1
+    },
+    {
+      "threshold": 0.93,
+      "hit_rate": 0,
+      "false_hit_rate": 0,
+      "raw_false_hit_rate": 1
+    },
+    {
+      "threshold": 0.94,
+      "hit_rate": 0,
+      "false_hit_rate": 0,
+      "raw_false_hit_rate": 1
+    },
+    {
+      "threshold": 0.95,
+      "hit_rate": 0,
+      "false_hit_rate": 0,
+      "raw_false_hit_rate": 1
+    },
+    {
+      "threshold": 0.97,
+      "hit_rate": 0,
+      "false_hit_rate": 0,
+      "raw_false_hit_rate": 1
+    }
+  ]
+}
