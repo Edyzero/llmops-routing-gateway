@@ -1,4 +1,4 @@
-"""UTC daily reservations survive restarts. Single event loop, no await within transactions."""
+"""Track rolling minute limits locally or in Redis and reserve daily budgets in SQL."""
 
 import time
 from collections import deque
@@ -38,6 +38,7 @@ class Limits:
         with self.store.engine.begin() as c:
             stmt_read = select(usage).filter_by(**key)
             if c.dialect.name == "postgresql" and (tokens or usd):
+                # Create the tenant-day row before locking it, even on the first request.
                 c.execute(pg_insert(usage).values(**key, tokens=0, usd=0).on_conflict_do_nothing())
                 stmt_read = stmt_read.with_for_update()
             row = c.execute(stmt_read).first()
@@ -69,6 +70,7 @@ class Limits:
         if not self.shared:
             entry[1] += inp + out
 
+        # Charge the original reservation day even if inference crosses midnight UTC.
         def settle(i=0, o=0):
             self.update(day, i + o - inp - out, cost(tier, i, o) - amount)
             if self.shared:

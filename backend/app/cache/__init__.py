@@ -78,8 +78,8 @@ class Cache:
                 for candidate, item in self._items.items():
                     if item.namespace != namespace or item.expiry <= now or _slots(item.prompt) != slots:
                         continue
-                    # Hashing loses term order and admits collisions. The offline
-                    # fallback accepts only phrasing changes to stop words.
+                    # Hash collisions and reordered terms can score highly. In lexical
+                    # mode, also require the same ordered tokens after normalization.
                     if self.model is None and self._tokens(item.prompt) != self._tokens(prompt):
                         continue
                     score = float(item.vector @ query)

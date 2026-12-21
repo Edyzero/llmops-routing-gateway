@@ -1,4 +1,4 @@
-"""A dev-label estimator with an explicit cold-start fallback."""
+"""Estimate fast-model success from development examples and fall back when untrained."""
 
 import json
 import re

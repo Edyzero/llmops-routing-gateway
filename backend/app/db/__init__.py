@@ -1,4 +1,4 @@
-"""Small relational store. One process owns admission and cache state."""
+"""SQL storage for traces, spans, per-tenant usage, policies and shadow results."""
 
 from sqlalchemy import JSON, Column, Float, Integer, MetaData, String, Table, create_engine, event, select
 from sqlalchemy.pool import StaticPool
