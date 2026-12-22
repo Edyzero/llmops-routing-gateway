@@ -22,7 +22,7 @@ With Docker Compose on Windows, macOS or Linux, run from the repository root.
 docker compose up --build
 ```
 
-Open [the console](http://127.0.0.1:5173) and [API docs](http://127.0.0.1:8000/docs). The loopback demo uses the key `strata-local`. Send “What is 15% of 200?” twice in Playground. Inspect the second trace to see which work disappeared. To enable the fault lab, set `ENABLE_CHAOS=1` in a local `.env` and recreate the service. [Security and tenant setup](docs/research/SECURITY.md).
+Open [the console](http://127.0.0.1:5173) and [API docs](http://127.0.0.1:8000/docs). The loopback demo uses the key `strata-local`. Send “What is 15% of 200?” twice in Playground. Inspect the second trace to see which work disappeared. To enable the fault lab, set `ENABLE_CHAOS=1` in a local `.env` and recreate the service. [Security and tenant setup](SECURITY.md).
 
 ### Native development
 
@@ -120,9 +120,9 @@ Raising the threshold alone rejected paraphrases while still accepting changed o
 
 ### Operational checks
 
-[Load and chaos report](reports/load_and_chaos_report.md) · [Observability](docs/observability-and-resilience.md) · [Test commands](docs/research/CONTRIBUTING.md)
+[Load and chaos report](reports/load_and_chaos_report.md) · [Observability](docs/observability-and-resilience.md) · [Test commands](CONTRIBUTING.md)
 
-The in-process fixture drill measured 123.6 requests/s on bypass and 417.7 requests/s on exact hits. All ten requests survived the simulated 503 storm. These are application measurements with synthetic upstream delays. The default demo runs on a single worker. The [staging drill](docs/deployment.md) exercises two API processes with shared PostgreSQL and Redis, including a dependency outage. Read the [deployment limits](docs/research/SECURITY.md) before using customer data.
+The in-process fixture drill measured 123.6 requests/s on bypass and 417.7 requests/s on exact hits. All ten requests survived the simulated 503 storm. These are application measurements with synthetic upstream delays. The default demo runs on a single worker. The [staging drill](docs/deployment.md) exercises two API processes with shared PostgreSQL and Redis, including a dependency outage. Read the [deployment limits](SECURITY.md) before using customer data.
 
 ## Research record
 
